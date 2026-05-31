@@ -1,5 +1,5 @@
-class Settings::PasswordsController < ApplicationController
-  def show
+class Settings::PasswordsController < Settings::BaseController
+def show
   end
 
   def update
